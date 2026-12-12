@@ -1,0 +1,87 @@
+=================================
+
+./trader NVDA B 5 1000e-9 127.0.0.1 8080 127.0.0.1 14000 debug
+
+t NVDA 1000 10 100
+t NVDA 1500 10 120
+q NVDA 2000 7 105 7 105
+q NVDA 2100 8 110 8 110
+q NVDA 2200 8 100 0 110
+q NVDA 2300 8 100 10 105
+
+Order
+Symbol: NVDA
+Time: 2000
+Side: BUY
+Qty: 5
+Prc: 105
+
+Order
+Symbol: NVDA
+Time: 2300
+Side: BUY
+Qty: 5
+Prc: 105
+
+=================================
+
+./trader NVDA S 5 1000e-9 127.0.0.1 8080 127.0.0.1 14000 debug
+
+t NVDA 1000 10 100
+t NVDA 1500 10 120
+q NVDA 2000 7 115 7 116
+q NVDA 2100 8 110 8 111
+q NVDA 2200 0 120 8 121
+q NVDA 2300 3 115 8 116
+
+Order
+Symbol: NVDA
+Time: 2000
+Side: SELL
+Qty: 5
+Prc: 115
+
+Order
+Symbol: NVDA
+Time: 2300
+Side: SELL
+Qty: 3
+Prc: 115
+
+=================================
+
+./trader NVDA B 5 1000e-9 127.0.0.1 8080 127.0.0.1 14000 debug
+
+t NVDA 1000 10 100
+t MSFT 1200 100 500
+t NVDA 1500 10 120
+t MSFT 1600 100 600
+q MSFT 2000 100 90 100 90
+q NVDA 2000 7 105 7 105
+t MSFT 2100 100 700
+q MSFT 2200 100 80 100 80
+q NVDA 2300 8 100 8 100
+q NVDA 2400 6 104 6 104
+
+Order
+Symbol: NVDA
+Time: 2000
+Side: BUY
+Qty: 5
+Prc: 105
+
+Order
+Symbol: NVDA
+Time: 2300
+Side: BUY
+Qty: 5
+Prc: 100
+
+Order
+Symbol: NVDA
+Time: 2400
+Side: BUY
+Qty: 5
+Prc: 104
+
+=================================
